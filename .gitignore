@@ -1,0 +1,23 @@
+# Secrets and local config - never commit
+.env
+.env.*
+*.env
+*.save
+channels_config*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local state and scratch
+last_recap_date.txt
+x_state.json
+dump_*.txt
+bot_OLD.py
+bot_claude_version.py
+bot_backup_*.py
+
+# macOS
+.DS_Store
